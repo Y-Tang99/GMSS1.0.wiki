@@ -1,2 +1,2 @@
 Welcome to the GMSS wiki!
-The author found a bug in the original code: the "beta" is the code stands for source shear-wave velocity (SWV) only, while in the original code the author use "beta" as the parameter for constructing SWV profiles in BJ(Boore and Joyner 1997, Boore 2016) model by mistake. The latter "beta" has been changed to "betavs" accordingly.
+The author found a bug in the original code: the "beta" in the code stands for source shear-wave velocity (SWV) only, while in the original code the author use "beta" as the parameter for constructing SWV profiles in BJ(Boore and Joyner 1997, Boore 2016) model by mistake. The latter "beta" has been changed to "betavs" accordingly.
